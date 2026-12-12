@@ -773,8 +773,7 @@
       ],
       "tsukuba_related": false,
       "benefits": {
-        "Living allowance": "Provided by NIMS",
-        "Accommodation fee": "Provided by NIMS (Ninomiya House)",
+        "Financial support": "NIMS provides living allowance and accommodation fee in Tsukuba.",
         "Visa": "Arrangements supported by NIMS",
         "Support": "Technical/administrative support in English at NIMS, Daily-life support service for foreign researchers"
       },
@@ -820,5 +819,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-12"
 }
