@@ -40,7 +40,7 @@
       ],
       "application_schedule": [
         {
-          "intake": "2027年4月入学",
+          "intake": "2026年度 第1次公募",
           "application_start": "2026年4月1日",
           "deadline": "2026年5月28日",
           "document_screening": "6月中旬",
@@ -48,15 +48,15 @@
           "note": "NIMSジュニア研究員"
         },
         {
-          "intake": "2027年9月入学",
+          "intake": "2026年度 第2次公募",
           "application_start": "2026年9月1日",
           "deadline": "2026年10月22日",
           "document_screening": "11月下旬",
-          "first_result": "11月下旬",
+          "first_result": "2027年2月中下旬",
           "note": "NIMSジュニア研究員"
         },
         {
-          "intake": "2027年4月入学（MIプログラム）",
+          "intake": "2026年度 第1次公募（MIプログラム）",
           "application_start": "2026年3月3日",
           "deadline": "2026年4月14日",
           "document_screening": "4月下旬",
@@ -65,7 +65,7 @@
           "note": "MIプログラム"
         },
         {
-          "intake": "2027年7月入学（MIプログラム）",
+          "intake": "2026年度 第2次公募（MIプログラム）",
           "application_start": "2026年7月1日",
           "deadline": "2026年7月30日",
           "document_screening": "8月上旬",
@@ -819,5 +819,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-12"
+  "last_updated": "2026-12-20"
 }
